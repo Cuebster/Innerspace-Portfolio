@@ -25,8 +25,9 @@ Start with a controlled, flat-floor materials-handling scenario; household movin
 
 | Product | Potential role in a robot-integrator application | Boundary |
 | --- | --- | --- |
-| **KyleDaemon** | Task coordination, bounded worker requests, memory and correlated results. | No direct permission to energize motors or override a robot safety controller. |
+| **KyleDaemon** | Task coordination, bounded worker requests, memory, contextual Pins and automatic associated-reference recall. | Offline contextual recall is verified; no direct permission to energize motors or override a robot safety controller. Robot-specific actions still require separate acceptance. |
 | **Vivian** | Spatial/reference context, frames, units, and relative positions. | Real robot localization, live sensor validation, and collision avoidance must be separately developed and verified. |
+| **SEER** | Visual reference indexing and bounded familiarity cues through an application-owned camera/media adapter. | The initial verified slice uses retained media; it does not establish live obstacle/person detection, physical robot perception or behavioral influence. |
 | **KZip** | Integrity-oriented infrastructure, reference endpoints, durable artifact handling. | Not a replacement for safety-certified motion control or protective stop mechanisms. |
 | **KyleDaemon Audio (KDA)** | Audio status, prompts, or alerts via an application adapter. | A voice or audio event is never itself a motion authorization. |
 | **KyleDaemon LLM** | Selected-source context, operator workbench, and explainable task-assistance surface. | Suggestions require current-state validation and explicit authorization before execution. |
@@ -34,6 +35,8 @@ Start with a controlled, flat-floor materials-handling scenario; household movin
 | **In Utero** | Existing simulation/reference consumer demonstrating product interoperability. | Game-domain verification does not establish physical-world performance or robot safety. |
 
 Not every future robotic system would need every product. The application and hardware owner decide which components to integrate, under separate authorization.
+
+The shared intelligence contracts remain independent of In Utero, Cesium, Unreal and any particular mapping provider. A robot adapter could supply camera, GNSS, Earth-map or local-positioning context with explicit frames, units, timestamps and provenance. Those are future integration options, not delivered hardware capabilities. Current state retains precedence over recalled information, and recollection does not authorize movement.
 
 ## Required work before claiming physical-world readiness
 

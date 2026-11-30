@@ -6,7 +6,7 @@
 
 **Innerspace** is a modular software infrastructure suite developed around independently owned products, explicit software development kits (SDKs), service endpoints, and adapter contracts. The engineering objective is to compose capabilities across applications without making any single application the owner of the underlying infrastructure or transferring its decision-making authority.
 
-The portfolio covers data and artifact infrastructure, memory and worker coordination, audio services, source-selected AI client functions, and spatial-reference services. **In Utero**, a Mars-themed Unreal Engine/Cesium simulation and game, is an integrated reference application demonstrating use of those components. It is **not** the infrastructure suite itself.
+The portfolio covers data and artifact infrastructure, memory and automatic contextual recall, worker coordination, audio services, source-selected AI client functions, spatial-reference services, and initial visual reference intelligence. **In Utero**, a Mars-themed Unreal Engine/Cesium simulation and game, is an integrated reference application demonstrating use of those components. It is **not** the infrastructure suite itself.
 
 This is a presentation of existing products, internally accepted engineering checkpoints, and possible licensed integration opportunities. It is not an offer of source code, a public download, or a claim of universal production certification.
 
@@ -15,10 +15,11 @@ This is a presentation of existing products, internally accepted engineering che
 | Product | Core responsibility | Integration relevance |
 | --- | --- | --- |
 | **KZip** | Durable archive/node infrastructure, native interfaces and SDK contracts | Application-owned artifact and infrastructure workflows |
-| **KyleDaemon** | Memory endpoint and bounded, signed task/worker coordination | Context retrieval, delegated work and result reconciliation |
+| **KyleDaemon** | Memory endpoint, contextual Pins SDK and bounded, signed task/worker coordination | Automatic context-triggered recall, delegated work and current-state reconciliation |
 | **KyleDaemon Audio (KDA)** | Native audio endpoint, SDK and adapters | Audio handling through independently managed services |
 | **KyleDaemon LLM** | Source-selected memory client/workbench and selected export | Controlled context selection and operator-facing tools |
 | **Vivian** | Spatial-reference SDK and endpoint, frame/unit-aware context | Coordinate and mapping support without claiming control of the consumer |
+| **SEER** | Independent visual intelligence product, versioned SDK and supported local interface | Initial retained-media view recognition and associative recall through an application-owned adapter |
 | **KyleDaemon MVP** | Preserved original source baseline | Product heritage and reproducible source identity; not a separate newly accepted runtime |
 | **Houston** | Signed operator control and recoverable worker lifecycle over KZip | Reference path for reconnect, recovery, recall and archive through an application adapter |
 | **In Utero** | Unreal Engine/Cesium multiplayer game and simulation | Reference consumer demonstrating product integration in a simulated world |
@@ -40,6 +41,16 @@ In Utero demonstrates integration in the game/simulation domain. New gameplay an
 Detailed scope and retained receipt hashes are in [Engineering Evidence](ENGINEERING_EVIDENCE.md). The integration diagram and ownership rules are in [Architecture Overview](ARCHITECTURE_OVERVIEW.md).
 
 Houston was verified independently for signed administration and with In Utero for worker lifecycle. A new domain would need an adapter for its own authority and state model.
+
+## Contextual and visual development milestones
+
+The accepted **M2** milestone adds KyleDaemon contextual Pins: matching circumstances can automatically surface an associated retained reference without a per-memory operator query. The accepted **M3 initial slice** establishes SEER's independent SDK/interface, acquisition and indexing of an actual retained visual experience, bounded positive/negative image-derived recognition, and automatic associative recall through the In Utero-owned reference adapter.
+
+These are scope-qualified offline capabilities. The visual cue came from actual retained media; the application reference used explicit offline context and an authored catalog reference. Native gameplay integration, behavioral influence, broader recognition and learning are not established by those results. The existing media and memory infrastructure is reused; recollection grants no execution authority.
+
+Provider-neutral contracts keep frames, units, timestamps and provenance explicit. Product cores remain independent of a particular simulation engine, environment or map provider; application and acquisition adapters handle those dependencies. Additional platforms and physical robots require their own verification.
+
+The immediate next production assignment remains **M4: Y7 simulated robotic development**, followed by the retained Red Gray and wider intelligence objectives. Detailed verification scope is in [Engineering Evidence](ENGINEERING_EVIDENCE.md#contextual-and-visual-intelligence-milestones).
 
 ## Potential commercial evaluation paths
 

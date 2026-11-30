@@ -12,6 +12,7 @@ Its architecture uses product-owned capabilities, SDKs, adapters, endpoints and 
 ### Portfolio navigation
 
 - [Executive Overview — Corporate Technology Brief](EXECUTIVE_OVERVIEW.md)
+- [Architecture Overview — Product Ownership and Integration](ARCHITECTURE_OVERVIEW.md)
 - [Engineering Evidence — Accepted Checkpoints and Integrity References](ENGINEERING_EVIDENCE.md)
 - [Licensing, Rights, and Controlled Access](LICENSING_AND_ACCESS.md)
 - [Potential Real-World Robotics Applications — Concept, Not Deployment](ROBOTICS_APPLICATION_CONCEPT.md)
@@ -21,10 +22,11 @@ Its architecture uses product-owned capabilities, SDKs, adapters, endpoints and 
 | Product | Engineering Domain |
 | --- | --- |
 | **KZip** | Durable infrastructure, archive/node operations and native interfaces |
-| **KyleDaemon** | Memory infrastructure and signed task/worker coordination |
+| **KyleDaemon** | Memory infrastructure, contextual Pins for automatic context-triggered recall, and signed task/worker coordination |
 | **KyleDaemon Audio (KDA)** | Native audio endpoint, SDK and integration adapters |
 | **KyleDaemon LLM** | Memory client/workbench, source selection and endpoint integration |
 | **Vivian** | Spatial reference infrastructure, mapping and coordinate-aware SDK |
+| **SEER** | Independent visual intelligence product with a versioned SDK, supported local interface and initial retained-media recognition |
 | **KyleDaemon MVP** | Original source baseline and reference foundation |
 | **Houston** | Signed operator control, durable requests, reconnect and worker lifecycle over KZip |
 | **In Utero** | Full-stack reference application demonstrating interoperability |
@@ -46,6 +48,7 @@ flowchart TB
         AU["KDA Audio"]
         LM["KyleDaemon LLM"]
         VI["Vivian Spatial"]
+        SE["SEER Visual Intelligence"]
     end
     BASE["KyleDaemon MVP<br/>source baseline"] -. "heritage" .-> KD
     KZ --> HOU["Houston · operator control"]
@@ -55,6 +58,7 @@ flowchart TB
     AU --> API
     LM --> API
     VI --> API
+    SE --> API
     API --> AD["Application-owned adapters & authority"]
     AD --> REF["In Utero<br/>full-stack reference application"]
     AD -. "possible licensed integrations" .-> OTH["Other domains<br/>(not claimed as delivered)"]
@@ -69,6 +73,14 @@ Independent providers expose capabilities through their own endpoints and SDK co
 **In Utero** is a UE/Cesium-based reference implementation demonstrating interoperability. It is not the reason the independent infrastructure products exist, and its game-domain acceptance does not authorize physical-world operations.
 
 [Houston](https://github.com/Cuebster/Houston) adds signed operator control, durable requests and recovery over KZip. In Utero uses its reference adapter for worker recall and archive. Unreal and Cesium retain world authority.
+
+## Contextual recall and visual intelligence — November 2026
+
+Two additional development milestones now extend the existing stack. **KyleDaemon contextual Pins** can automatically surface an associated retained memory reference when matching context arrives, without an operator issuing a separate retrieval query for each match. Retrieval remains selective and bounded; recalled information does not authorize an action.
+
+**SEER** is an independent visual intelligence product with a versioned SDK and supported local request/response interface. Its initial verified slice indexes retained visual experiences by reference and recognizes bounded view similarity from actual image pixels. Through the In Utero-owned reference adapter, a matching retained-media cue automatically surfaced its associated catalog reference using the same Pins SDK; the unrelated negative cue triggered no retrieval.
+
+This is an **offline reference capability**, not native gameplay integration, general scene understanding, demonstrated behavioral influence or learning. Product contracts remain provider-neutral; capture mechanisms, map providers and application authority stay behind supported adapters. See [architecture and ownership](ARCHITECTURE_OVERVIEW.md#contextual-and-visual-intelligence) and [measured scope and next milestone](ENGINEERING_EVIDENCE.md#contextual-and-visual-intelligence-milestones).
 
 ## Candidate real-world applications
 
