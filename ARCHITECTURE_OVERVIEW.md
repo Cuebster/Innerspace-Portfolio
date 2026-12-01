@@ -1,8 +1,8 @@
-# INNERSPACE â€” Visual Technology Overview
+# INNERSPACE — Visual Technology Overview
 
-**Corporate architecture summary Â· Proprietary technology Â· No software distribution**
+**Corporate architecture summary · Proprietary technology · No software distribution**
 
-Innerspace brings distinct software product lines together using explicit interfaces, SDKs, adapter contracts, and owner-controlled execution boundaries. The products retain their own identity, responsibilities, state, and development histories. **In Utero is one demonstrated application of the stackâ€”not the reason the infrastructure products exist.**
+Innerspace brings distinct software product lines together using explicit interfaces, SDKs, adapter contracts, and owner-controlled execution boundaries. The products retain their own identity, responsibilities, state, and development histories. **In Utero is one demonstrated application of the stack—not the reason the infrastructure products exist.**
 
 ## Architecture at a glance
 
@@ -21,15 +21,15 @@ flowchart TB
     MVP["KyleDaemon MVP<br/>Original source baseline"]:::baseline
     MVP -. "source lineage, not a deployed runtime claim" .-> KD
 
-    subgraph Integration["INNERSPACE â€” COMPOSITION BOUNDARY"]
+    subgraph Integration["INNERSPACE — COMPOSITION BOUNDARY"]
         direction TB
-        IFACES["Product-owned interfaces<br/>SDKs Â· endpoints Â· client surfaces"]:::boundary
-        CONTRACT["Explicit shared contracts<br/>Requirements Â· mapping Â· verification"]:::boundary
+        IFACES["Product-owned interfaces<br/>SDKs · endpoints · client surfaces"]:::boundary
+        CONTRACT["Explicit shared contracts<br/>Requirements · mapping · verification"]:::boundary
         ADAPT["Application-owned adapters<br/>Authorization and state boundaries"]:::boundary
         IFACES --> CONTRACT --> ADAPT
     end
 
-    KZ --> HOU["Houston Â· operator control"]
+    KZ --> HOU["Houston · operator control"]
     HOU --> IFACES
     KZ --> IFACES
     KD --> IFACES
@@ -59,11 +59,11 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    H["Houston Â· operator policy and journal"]
-    K["KZip Â· signed transport"]
-    A["In Utero Â· reference adapter"]
-    U["Unreal / Cesium Â· world authority"]
-    R["KZip Ark Â· snapshots"]
+    H["Houston · operator policy and journal"]
+    K["KZip · signed transport"]
+    A["In Utero · reference adapter"]
+    U["Unreal / Cesium · world authority"]
+    R["KZip Ark · snapshots"]
     H <-->|"requests and receipts"| K
     K <-->|"typed operations"| A
     A <-->|"world outcomes"| U
@@ -100,7 +100,7 @@ flowchart LR
 
 The initial offline path was exercised by the In Utero-owned **Python reference adapter**, using actual historical visual input with explicitly offline spatial and catalog context. A positive cue surfaced its exact associated catalog reference; the unrelated negative cue did not retrieve. That initial result alone did not establish native behavior; the later accepted integration is described below.
 
-### Accepted native integration â€” November 30, 2026
+### Accepted native integration — November 30, 2026
 
 The later reference application consumes live runtime observations and actual acquired images through the same product-owned SDKs and application-owned adapters. SEER supplies image-derived recognition; KyleDaemon Pins automatically retrieves relevant retained references without a separate operator memory query; Vivian supplies spatial context. Current task state and native eligibility/safety checks decide whether a proposed action is admissible. Bounded robotic decision delivery and Red Gray patrol influence were demonstrated; recollection itself never grants authority.
 
