@@ -32,9 +32,36 @@ The following results reuse accepted private engineering evidence. This public d
 
 Acquisition, recognition, recall and action remain distinct. Retaining a visual reference is not recognizing it; recognizing a familiar view is not understanding a scene; recalling associated information is not authorization to act. Measured offline recognition does not establish real-time native gameplay performance.
 
-### Development tracking and immediate return
+## November 30, 2026 native integration and physical acceptance
 
-M2 and the initial M3 reference slice are accepted within those boundaries. **M4 — return to Y7 simulated robotic development — remains the immediate next production assignment.** M5 Red Gray development and M6 wider intelligence integration remain scheduled, along with previously queued objectives. Broader SEER recognition, live/native integration, durable contextual lifecycle, experience-influenced behavior and learning remain explicit future gates; this documentation does not claim they are complete or make all of them prerequisites for the Y7 return.
+These milestones reuse privately retained engineering receipts, original recordings and owner visual acceptance. This public update adds no trial or implementation claim and does not publish the underlying evidence or proprietary implementation.
+
+| Accepted advancement | Demonstrated result | Limit |
+| --- | --- | --- |
+| **Shared contextual Pins** | Relevant circumstances automatically surface authoritative retained references without an explicit per-memory operator query. Existing scope, deduplication, bounded retrieval and present-state reconciliation remain in force. | Authored associations and automatic recall are not learning or authorization to act. |
+| **SEER expanded visual SDK** | Composable edges/contours, shapes/silhouettes, contrast, color patterns and structural descriptors; bounded multiview references and temporal continuity. Independent-capture held-out evaluation matched 3 positive frames and rejected 3 near-miss images, including an uncertain abstention. | Small, correlated groups and bounded visual familiarity; not population accuracy, general object recognition or arbitrary viewpoint invariance. |
+| **Y7 simulated robotic operation and intelligence** | Supported seating/release, standing-operator acquisition, loaded wheel transport and destination unloading; relevant retained task/procedure recall, actual-image recognition, guarded recommendations and accepted native intelligence decision delivery with supported release. | Native game/simulation physics, not a deployed physical robot, complete Stage Y or certified hardware behavior. |
+| **Red Gray encounters and experienced response** | Three retained nonlethal encounters, live SEER/Pins-informed patrol influence, and a final eligible player strafe producing native notice, pause/assessment and resumption of the original patrol. Measured results and owner visual review agreed. | Episode-specific acceptance; no universal behavioral selectivity, broad faction completion or learning claim. |
+| **Native movement with observation acquisition** | Ordinary networked player movement and genuine timestamped pose acquisition operated together, retaining complete required observation windows. | No fabricated, interpolated or duplicate observations; local input receipts remain distinct from authoritative movement/perception. |
+| **Houston persistent lifecycle** | Revision-aware recovery preserved the original durable identity, same active lease, evolved saved state and all four accepted history records. Signed return passed all 12 postflight checks. | Recovery remains guarded and application-scoped; it does not authorize replaying migration, overwriting newer experience or bypassing custody. |
+
+### Final experienced-response measurements
+
+| Quantity | Accepted measured result | Interpretation |
+| --- | --- | --- |
+| Requested movement stimulus | 150 ms; recorded native input interval approximately 154.235 ms | Ordinary native player input; unchanged stimulus request, collision and replication. |
+| Native notice | **13 ms** after recorded input start | One observed phase of native visible-movement sensing, not an end-to-end SEER recognition benchmark or universal worst case. |
+| Complete-window observation coverage | **55 ms** maximum distance from any point in each required window to a retained real sample | Passed the original **100 ms** criterion. This is coverage, not a 55 ms sampling period or sensor latency. |
+| Authoritative/client body pose agreement | **0.7343 cm** for both clients | Passed the original **20 cm** tolerance for the bound body observation; not a global localization accuracy claim. |
+| Signed postflight | **12/12 checks passed** | Identity, original lease, four-record history and stored state preserved; no pending owned processes. |
+
+The owner observed forward/backward movement without a response, then a strafe followed by notice, pause, assessment and resumed patrol. This visual observation corroborates the measured episode; it is not evidence of a universal rule about movement direction. Earlier accepted robot and encounter results were retained rather than replayed for this final probe.
+
+### Development tracking and next boundaries
+
+M2/M3, bounded M4A Y7 physical operation, M4B robotic contextual integration and the subsequent native robot decision/release are accepted within their recorded scopes. The retained M5 physical encounters and remaining experienced-response condition are now closed by the November 30 owner-reviewed result. M6 SEER SDK advancement and bounded native application integration are accepted; the overall Master Intelligence Plan is **not complete**. Continue wider integration and independent held-out recognition evaluation, positive generalization, near-miss discrimination, ambiguity handling, temporal recognition, recall reliability and resource measurement. Dedicated/full Stage Y and outstanding auxiliary diagnostic/robot timing follow-ups remain separately tracked. Preserve every previously queued objective.
+
+Staged perception objectives also retain articulated bodies/machines and geometry; shadows, silhouettes and reflections; motion, orientation, attention and proximity; markings/text/codes; illumination, thermal/spectral sensing where supported; spatial continuity and environmental changes; and reconstruction from persistent event evidence. These are staged objectives, not claims that all have been implemented. Direct observation, inferred interpretation, uncertainty and authoritative state remain distinct.
 
 The product cores use provider-neutral contracts and application-owned adapters. Cesium belongs to In Utero, not SEER. Architecture portability does not imply that every platform, sensor, map provider or physical system has already been execution-qualified.
 

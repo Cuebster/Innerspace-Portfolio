@@ -6,6 +6,10 @@ Innerspace has been developed around independent software infrastructure, SDKs, 
 
 The design intent is to support useful, supervised work systems with bounded tasks, clear accountability, and explicit safety controls. This is a commercial *candidate*, not an available robotic moving service or a statement of demonstrated physical-world capability.
 
+## Accepted simulation progress — November 30, 2026
+
+Y7 demonstrated native simulated seating/release, acquisition, loaded transport and unloading. Its application-owned adapter now combines automatic contextual procedure recall and bounded image-derived recognition with present-state guards; native intelligence decision delivery and supported release were accepted and visually reviewed. These are functional simulation results, not physical-hardware deployment or full Stage Y acceptance. See [engineering evidence and boundaries](ENGINEERING_EVIDENCE.md#november-30-2026-native-integration-and-physical-acceptance).
+
 ## Example application: robotics-assisted moving and material handling
 
 Consider a moving operation: relocating packed boxes and other eligible objects from a designated pickup area to a truck loading area, warehouse bay, or marked drop-off station. A robotic worker could eventually assist with repeatable transport steps if the necessary physical equipment, perception, controls, validation, and operating procedures were independently developed and accepted.
@@ -25,9 +29,9 @@ Start with a controlled, flat-floor materials-handling scenario; household movin
 
 | Product | Potential role in a robot-integrator application | Boundary |
 | --- | --- | --- |
-| **KyleDaemon** | Task coordination, bounded worker requests, memory, contextual Pins and automatic associated-reference recall. | Offline contextual recall is verified; no direct permission to energize motors or override a robot safety controller. Robot-specific actions still require separate acceptance. |
+| **KyleDaemon** | Task coordination, bounded worker requests, memory, contextual Pins and automatic associated-reference recall. | Offline and bounded native simulated contextual integration are verified; no direct permission to energize motors or override a robot safety controller. Robot-specific actions still require separate acceptance. |
 | **Vivian** | Spatial/reference context, frames, units, and relative positions. | Real robot localization, live sensor validation, and collision avoidance must be separately developed and verified. |
-| **SEER** | Visual reference indexing and bounded familiarity cues through an application-owned camera/media adapter. | The initial verified slice uses retained media; it does not establish live obstacle/person detection, physical robot perception or behavioral influence. |
+| **SEER** | Visual reference indexing and bounded familiarity cues through an application-owned camera/media adapter. | Retained-media and bounded live simulation recognition/recall are verified; this does not establish general obstacle/person detection or physical robot perception. |
 | **KZip** | Integrity-oriented infrastructure, reference endpoints, durable artifact handling. | Not a replacement for safety-certified motion control or protective stop mechanisms. |
 | **KyleDaemon Audio (KDA)** | Audio status, prompts, or alerts via an application adapter. | A voice or audio event is never itself a motion authorization. |
 | **KyleDaemon LLM** | Selected-source context, operator workbench, and explainable task-assistance surface. | Suggestions require current-state validation and explicit authorization before execution. |

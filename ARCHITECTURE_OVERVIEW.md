@@ -1,8 +1,8 @@
-# INNERSPACE — Visual Technology Overview
+# INNERSPACE â€” Visual Technology Overview
 
-**Corporate architecture summary · Proprietary technology · No software distribution**
+**Corporate architecture summary Â· Proprietary technology Â· No software distribution**
 
-Innerspace brings distinct software product lines together using explicit interfaces, SDKs, adapter contracts, and owner-controlled execution boundaries. The products retain their own identity, responsibilities, state, and development histories. **In Utero is one demonstrated application of the stack—not the reason the infrastructure products exist.**
+Innerspace brings distinct software product lines together using explicit interfaces, SDKs, adapter contracts, and owner-controlled execution boundaries. The products retain their own identity, responsibilities, state, and development histories. **In Utero is one demonstrated application of the stackâ€”not the reason the infrastructure products exist.**
 
 ## Architecture at a glance
 
@@ -21,15 +21,15 @@ flowchart TB
     MVP["KyleDaemon MVP<br/>Original source baseline"]:::baseline
     MVP -. "source lineage, not a deployed runtime claim" .-> KD
 
-    subgraph Integration["INNERSPACE — COMPOSITION BOUNDARY"]
+    subgraph Integration["INNERSPACE â€” COMPOSITION BOUNDARY"]
         direction TB
-        IFACES["Product-owned interfaces<br/>SDKs · endpoints · client surfaces"]:::boundary
-        CONTRACT["Explicit shared contracts<br/>Requirements · mapping · verification"]:::boundary
+        IFACES["Product-owned interfaces<br/>SDKs Â· endpoints Â· client surfaces"]:::boundary
+        CONTRACT["Explicit shared contracts<br/>Requirements Â· mapping Â· verification"]:::boundary
         ADAPT["Application-owned adapters<br/>Authorization and state boundaries"]:::boundary
         IFACES --> CONTRACT --> ADAPT
     end
 
-    KZ --> HOU["Houston · operator control"]
+    KZ --> HOU["Houston Â· operator control"]
     HOU --> IFACES
     KZ --> IFACES
     KD --> IFACES
@@ -59,11 +59,11 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    H["Houston · operator policy and journal"]
-    K["KZip · signed transport"]
-    A["In Utero · reference adapter"]
-    U["Unreal / Cesium · world authority"]
-    R["KZip Ark · snapshots"]
+    H["Houston Â· operator policy and journal"]
+    K["KZip Â· signed transport"]
+    A["In Utero Â· reference adapter"]
+    U["Unreal / Cesium Â· world authority"]
+    R["KZip Ark Â· snapshots"]
     H <-->|"requests and receipts"| K
     K <-->|"typed operations"| A
     A <-->|"world outcomes"| U
@@ -75,11 +75,11 @@ flowchart TB
 | Repository / product line | Documented responsibility | Delivery distinction |
 | --- | --- | --- |
 | **KZip** | Durable infrastructure, archive/node operations, and native reference interfaces. | Accepted standalone native package. |
-| **KyleDaemon** | Accepted CPU memory endpoint, signed task/worker fabric, and contextual Pins SDK for bounded automatic recall. | Existing complete memory-runtime reconstruction remains tied to the accepted distribution; the newer contextual SDK is separately verified offline. |
+| **KyleDaemon** | Accepted CPU memory endpoint, signed task/worker fabric, and contextual Pins SDK for bounded automatic recall. | Existing complete memory-runtime reconstruction remains tied to the accepted distribution; the contextual SDK has offline controls and later bounded native application integration. |
 | **KyleDaemon Audio (KDA)** | Native audio endpoint, SDK, and bridge adapters. | Accepted standalone native package. |
 | **KyleDaemon LLM** | Source-selected memory client/workbench, verified endpoint mapping, and selected export. | Published source/interfaces; offline runtime dependencies remain distinct. |
 | **Vivian** | Spatial/reference-context SDK and endpoint with frame/unit-aware mapping. | Published source/interfaces; context is non-authoritative to the consuming application. |
-| **SEER** | Independent visual intelligence, retained-experience references, bounded image-derived view recognition, versioned SDK and supported local interface. | Initial retained-media SDK and application-owned Python reference adapter verified; no native engine integration or behavioral influence claimed. |
+| **SEER** | Independent visual intelligence, retained-experience references, bounded image-derived view recognition, versioned SDK and supported local interface. | Initial retained-media SDK plus later bounded live recognition/recall and native behavioral influence through application-owned adapters; broader recognition remains in development. |
 | **KyleDaemon MVP** | Original source baseline and reference foundation. | Preserved source baseline; **not** an independently accepted new runtime endpoint. |
 | **Houston** | Authorized operator requests, durable queue, reconnect and recovery through KZip. | SDK 0.1.0 and In Utero reference adapter verified on Windows. |
 | **In Utero** | UE/Cesium reference application using independent product adapters. | Demonstrated integration; not a distribution of the suite or an authorization for physical-world operation. |
@@ -98,13 +98,21 @@ flowchart LR
     PINS --> REF["Associated retained reference<br/>Information, not action authority"]
 ```
 
-This path was exercised by the In Utero-owned **Python reference adapter**, using actual historical visual input with explicitly offline spatial and catalog context. A positive cue surfaced its exact associated catalog reference; the unrelated negative cue did not retrieve. It does not establish a deployed native game-engine capability or an experience-influenced action.
+The initial offline path was exercised by the In Utero-owned **Python reference adapter**, using actual historical visual input with explicitly offline spatial and catalog context. A positive cue surfaced its exact associated catalog reference; the unrelated negative cue did not retrieve. That initial result alone did not establish native behavior; the later accepted integration is described below.
+
+### Accepted native integration â€” November 30, 2026
+
+The later reference application consumes live runtime observations and actual acquired images through the same product-owned SDKs and application-owned adapters. SEER supplies image-derived recognition; KyleDaemon Pins automatically retrieves relevant retained references without a separate operator memory query; Vivian supplies spatial context. Current task state and native eligibility/safety checks decide whether a proposed action is admissible. Bounded robotic decision delivery and Red Gray patrol influence were demonstrated; recollection itself never grants authority.
+
+SEER now composes edges, contours, shape/silhouette, contrast, color-pattern and structural features, bounded multiview references and successive-frame continuity. These support tested familiarity and discrimination, with unknown/ambiguous/uncertain outcomes. Descriptors are not general semantic segmentation or complete 3D understanding. Existing acquisition and evidence utilities own capture; SEER consumes acquired observations rather than competing for application control. Native player motion can coexist with genuine timestamped pose acquisition under the existing command-ownership boundary.
+
+Houston owns revision-aware lifecycle recovery: guarded advancement of an evolved archived checkpoint preserves durable identity, active lease and experience history. Application adapters validate domain state; signed transport and authoritative native observations remain separate responsibilities. Recovery does not authorize restoring obsolete experience or bypassing current-state guards.
 
 **Provider-neutral contracts.** SEER's independent product, SDK and interface remain independent of environment, operating platform, mapping provider and simulation engine. Shared contextual Pins and other independent products follow the same principle. Context carries explicit coordinate frames, units, timestamps and provenance. Media-relative frame times remain distinct from authoritative application or sensor times.
 
 Cesium and Unreal are dependencies of the In Utero application, not SEER. A future robot's own adapter could use physical cameras, GNSS, Earth mapping or local positioning without making any of those providers part of the SEER core. This is an architectural boundary, not a claim that those hardware/platform integrations have already been verified.
 
-Broader recognition, live/native integration, behavioral influence and actual learning remain separate future acceptance gates. Fixed associations, retained-view similarity and automatic retrieval alone do not establish learning.
+Broader recognition and additional native applications remain future acceptance gates. The demonstrated native behavioral influence is bounded to the accepted tasks; fixed associations, retained-view similarity and automatic retrieval do not establish learning.
 
 ## Integration rules that matter
 

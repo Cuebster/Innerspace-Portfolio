@@ -26,7 +26,7 @@ Its architecture uses product-owned capabilities, SDKs, adapters, endpoints and 
 | **KyleDaemon Audio (KDA)** | Native audio endpoint, SDK and integration adapters |
 | **KyleDaemon LLM** | Memory client/workbench, source selection and endpoint integration |
 | **Vivian** | Spatial reference infrastructure, mapping and coordinate-aware SDK |
-| **SEER** | Independent visual intelligence product with a versioned SDK, supported local interface and initial retained-media recognition |
+| **SEER** | Independent visual intelligence product with a versioned SDK, supported local interface, structural/color recognition and temporal visual continuity |
 | **KyleDaemon MVP** | Original source baseline and reference foundation |
 | **Houston** | Signed operator control, durable requests, reconnect and worker lifecycle over KZip |
 | **In Utero** | Full-stack reference application demonstrating interoperability |
@@ -74,13 +74,23 @@ Independent providers expose capabilities through their own endpoints and SDK co
 
 [Houston](https://github.com/Cuebster/Houston) adds signed operator control, durable requests and recovery over KZip. In Utero uses its reference adapter for worker recall and archive. Unreal and Cesium retain world authority.
 
-## Contextual recall and visual intelligence — November 2026
+## Accepted native intelligence and physical behavior — November 30, 2026
+
+The accepted reference application now combines **automatic contextual recall, image-derived visual recognition and guarded native behavior**. Y7 demonstrated simulated physical seating/release, acquisition, loaded transport and unloading, followed by contextual intelligence integration and accepted native decision delivery. Red Gray demonstrated retained physical encounters, live visual/Pins-informed patrol influence, movement notice, experienced pause/assessment and resumption of its original patrol.
+
+The final owner-reviewed Red Gray run recorded **13 ms native notice**, **55 ms maximum distance to a real observation across the required retained windows**, and **0.7343 cm authoritative/client pose agreement**. The original 100 ms observation and 20 cm pose requirements remained intact. These are results of a bounded run, not universal timing or accuracy guarantees. Native player movement and observation acquisition operated together; signed return preserved the original identity, active lease and four accepted history records.
+
+SEER's expanded SDK adds composable edges, contours, shapes, silhouettes, contrast, color patterns and structural descriptors, plus bounded multiview references and temporal continuity. Unknown, ambiguous and uncertain observations need not force recognition. Verified recognition remains bounded by actual tested imagery; universal recognition and autonomous learning are not claimed.
+
+See [accepted measurements and development roadmap](ENGINEERING_EVIDENCE.md#november-30-2026-native-integration-and-physical-acceptance) and [product ownership](ARCHITECTURE_OVERVIEW.md#contextual-and-visual-intelligence). The Master Intelligence Plan remains in progress.
+
+## Initial contextual recall and visual intelligence — historical M2/M3 scope
 
 Two additional development milestones now extend the existing stack. **KyleDaemon contextual Pins** can automatically surface an associated retained memory reference when matching context arrives, without an operator issuing a separate retrieval query for each match. Retrieval remains selective and bounded; recalled information does not authorize an action.
 
 **SEER** is an independent visual intelligence product with a versioned SDK and supported local request/response interface. Its initial verified slice indexes retained visual experiences by reference and recognizes bounded view similarity from actual image pixels. Through the In Utero-owned reference adapter, a matching retained-media cue automatically surfaced its associated catalog reference using the same Pins SDK; the unrelated negative cue triggered no retrieval.
 
-This is an **offline reference capability**, not native gameplay integration, general scene understanding, demonstrated behavioral influence or learning. Product contracts remain provider-neutral; capture mechanisms, map providers and application authority stay behind supported adapters. See [architecture and ownership](ARCHITECTURE_OVERVIEW.md#contextual-and-visual-intelligence) and [measured scope and next milestone](ENGINEERING_EVIDENCE.md#contextual-and-visual-intelligence-milestones).
+Those initial M2/M3 results established an **offline reference capability**. The later November 30 native integration described above separately establishes bounded application behavior; neither milestone establishes general scene understanding or learning. Product contracts remain provider-neutral; capture mechanisms, map providers and application authority stay behind supported adapters. See [architecture and ownership](ARCHITECTURE_OVERVIEW.md#contextual-and-visual-intelligence) and [measured scope and next milestone](ENGINEERING_EVIDENCE.md#contextual-and-visual-intelligence-milestones).
 
 ## Candidate real-world applications
 

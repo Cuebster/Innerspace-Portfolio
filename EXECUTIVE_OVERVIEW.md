@@ -19,7 +19,7 @@ This is a presentation of existing products, internally accepted engineering che
 | **KyleDaemon Audio (KDA)** | Native audio endpoint, SDK and adapters | Audio handling through independently managed services |
 | **KyleDaemon LLM** | Source-selected memory client/workbench and selected export | Controlled context selection and operator-facing tools |
 | **Vivian** | Spatial-reference SDK and endpoint, frame/unit-aware context | Coordinate and mapping support without claiming control of the consumer |
-| **SEER** | Independent visual intelligence product, versioned SDK and supported local interface | Initial retained-media view recognition and associative recall through an application-owned adapter |
+| **SEER** | Independent visual intelligence product, versioned SDK and supported local interface | Expanded bounded structural/color/temporal recognition and associative recall through application-owned adapters |
 | **KyleDaemon MVP** | Preserved original source baseline | Product heritage and reproducible source identity; not a separate newly accepted runtime |
 | **Houston** | Signed operator control and recoverable worker lifecycle over KZip | Reference path for reconnect, recovery, recall and archive through an application adapter |
 | **In Utero** | Unreal Engine/Cesium multiplayer game and simulation | Reference consumer demonstrating product integration in a simulated world |
@@ -46,11 +46,17 @@ Houston was verified independently for signed administration and with In Utero f
 
 The accepted **M2** milestone adds KyleDaemon contextual Pins: matching circumstances can automatically surface an associated retained reference without a per-memory operator query. The accepted **M3 initial slice** establishes SEER's independent SDK/interface, acquisition and indexing of an actual retained visual experience, bounded positive/negative image-derived recognition, and automatic associative recall through the In Utero-owned reference adapter.
 
-These are scope-qualified offline capabilities. The visual cue came from actual retained media; the application reference used explicit offline context and an authored catalog reference. Native gameplay integration, behavioral influence, broader recognition and learning are not established by those results. The existing media and memory infrastructure is reused; recollection grants no execution authority.
+Those initial M2/M3 results are scope-qualified offline capabilities. The visual cue came from actual retained media; the application reference used explicit offline context and an authored catalog reference. Native gameplay integration, behavioral influence, broader recognition and learning are not established by those results. The existing media and memory infrastructure is reused; recollection grants no execution authority.
 
 Provider-neutral contracts keep frames, units, timestamps and provenance explicit. Product cores remain independent of a particular simulation engine, environment or map provider; application and acquisition adapters handle those dependencies. Additional platforms and physical robots require their own verification.
 
-The immediate next production assignment remains **M4: Y7 simulated robotic development**, followed by the retained Red Gray and wider intelligence objectives. Detailed verification scope is in [Engineering Evidence](ENGINEERING_EVIDENCE.md#contextual-and-visual-intelligence-milestones).
+The November 30 acceptance extends this foundation to native Y7 simulated physical operation and contextual intelligence, accepted robot decision delivery, Red Gray encounters and experienced pause/assess response, and guarded persistent lifecycle recovery. Native player movement and genuine observation acquisition coexist. The final episode measured 13 ms native notice, 55 ms complete-window nearest-observation coverage and 0.7343 cm pose agreement, within unchanged 100 ms/20 cm requirements. These are bounded measured results, not universal guarantees. Wider M6 integration and richer held-out recognition remain in development; the Master Intelligence Plan is not fully accepted. Detailed verification scope is in [Engineering Evidence](ENGINEERING_EVIDENCE.md#contextual-and-visual-intelligence-milestones).
+
+## Accountable cumulative engineering — commercial potential
+
+The demonstrated process combines reusable independent products, bounded execution authority, retained experience, measured native outcomes, signed recovery and owner-reviewed evidence. It offers a potential basis for accountable, cumulative and resource-conscious autonomous engineering: accepted capabilities accumulate while prior work, identity and recovery points remain traceable. Resource discipline means reusing successful components and limiting replay, builds and tests to demonstrated needs.
+
+This is a commercial evaluation proposition, not a measured return-on-investment claim, guaranteed cost reduction or proof of unrestricted unattended engineering. Wider deployment, general autonomy and physical-world systems require their own evidence and authorization. [See measured scope and remaining development](ENGINEERING_EVIDENCE.md#november-30-2026-native-integration-and-physical-acceptance).
 
 ## Potential commercial evaluation paths
 
