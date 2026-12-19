@@ -65,6 +65,23 @@ Staged perception objectives also retain articulated bodies/machines and geometr
 
 The product cores use provider-neutral contracts and application-owned adapters. Cesium belongs to In Utero, not SEER. Architecture portability does not imply that every platform, sensor, map provider or physical system has already been execution-qualified.
 
+## December 2026 account-scoped association and selected-reference work
+
+**Status reviewed December 19, 2026.** This public summary reuses the accepted private engineering records and current source checkpoint. It introduces no new build, runtime test, consent, grant or measurement.
+
+| Work | Demonstrated or implemented | Remaining boundary |
+| --- | --- | --- |
+| **Native companion association — accepted December 15** | Fresh owner authentication/resolution succeeded; a separately authenticated foreign account was refused without private context. Both clients closed and the signed zero-client stored return passed all 12 checks. Original durable identity, native ownership, state/history and active lease were preserved. | Read-only association acceptance does not authorize blanket mailbox access, private-content retrieval, conversation or character control. |
+| **Administration and lifecycle foundation** | The retained operator/signing setup, controlled image activation and original-lease stored return were accepted within their documented application scope. The association run returned its temporary administration receiver to Disabled. | This is controlled application integration, not a complete generic control panel, public runtime endpoint or unrestricted unattended operation. |
+| **Selected-reference/M3 — source implemented December 16–17** | Predecessor-bound single-mail-body amendments, correlated authenticated retrieval, exact request-specific mouse/operator approval, structured LLM source export bindings and metadata-only restoration are connected at source level. Existing body-only mail export and a single-body source adapter preserve the established product boundaries. | Actual M3 materialization, four complete production profile forms, affected native compilation/deployment and end-to-end acceptance remain pending. The existing read-only association is unchanged. |
+| **Capacity and source provenance** | The source adapter retains exact selected-body/source correspondence and projects current, pending, committed and expired-withdrawn profile forms using the existing bounded writer contract. Constructed checks establish mechanics only. | Raw free space is not a complete capacity result. No real source identity, production capacity pass or provider consumption is inferred. No evidence deletion or limit increase is accepted. |
+| **Passive task-context integration** | Application-owned same-session task/Pins/recall bindings and effective native-deadline handling have focused offline checks. | Fresh native owning-operation verification and durable activation-state export/restore remain distinct open items; prior accepted robot work is not replayed just to produce proof. |
+| **SEER recognition robustness — ongoing** | Accepted SDK/endpoint, bounded visual matching and contextual integration remain working. Later frozen-candidate and held-out work records view misses, premature loss/return delay, abstention tradeoffs and no-go findings. | No universal recognition, independent-positive gain from every successor, autonomous learning or complete M6 acceptance is claimed. Frozen evaluations remain separate from future development. |
+
+The [public INNERSPACE project](https://github.com/users/Cuebster/projects/2) now opens with Portfolio Overview and completed milestones first. SEER's accepted capability and its robustness backlog are separate cards. Public summaries are readable without implementation access; evidence/source links can still require authorized repository access.
+
+Character personality/speech, private retrieval/conversation, colony work and broader staged perception remain queued. The media archive and [completed Martian Ice album](MARTIAN_ICE.md) are creative outputs, not substitute verification receipts.
+
 ## Integrity references — retained private acceptance receipts
 
 The following SHA-256 values identify accepted receipt files documented in the Build221 stack guide. They are **integrity anchors**, not downloadable artifacts, security certifications, or proof of independent review. An authorized reviewer would need access to the corresponding exact receipt bytes to reproduce the hash comparison.

@@ -1,6 +1,6 @@
 # INNERSPACE — Executive Technology Overview
 
-**Proprietary modular software infrastructure | Documentation-only technology portfolio | November 2026**
+**Proprietary modular software infrastructure | Documentation-only technology portfolio | Updated December 19, 2026**
 
 ## Executive summary
 
@@ -23,6 +23,12 @@ This is a presentation of existing products, internally accepted engineering che
 | **KyleDaemon MVP** | Preserved original source baseline | Product heritage and reproducible source identity; not a separate newly accepted runtime |
 | **Houston** | Signed operator control and recoverable worker lifecycle over KZip | Reference path for reconnect, recovery, recall and archive through an application adapter |
 | **In Utero** | Unreal Engine/Cesium multiplayer game and simulation | Reference consumer demonstrating product integration in a simulated world |
+
+## December 2026 progress
+
+IN UTERO's account-scoped native read-only companion association is now accepted: authenticated owner resolution succeeds, foreign-account access refuses, and original durable character/ownership/history/lease is preserved. The next selected-reference connection is implemented in source through the existing mail, administration and LLM-client adapters; actual selected material, full production capacity, native builds/deployment and end-to-end acceptance are still pending. Private retrieval and generated conversation are not presented as delivered.
+
+SEER and contextual Pins retain their working SDK/application capabilities while recognition robustness and durable activation-state continuity remain separate ongoing objectives. The [live public project](https://github.com/users/Cuebster/projects/2) separates accepted milestones, current development and future work. [December engineering scope](ENGINEERING_EVIDENCE.md#december-2026-account-scoped-association-and-selected-reference-work) gives the measured boundaries.
 
 ## Why the architecture matters
 
@@ -68,12 +74,12 @@ A practical next step for an interested party is a scoped discussion with the ri
 
 ## Existing development media
 
-- [Owner-maintained Facebook development videos and screenshots](https://www.facebook.com/KyleDanielWebster) — external source archive; individual posts may require Facebook access.
-- [IN UTERO — Martian Lemonade on YouTube Music](https://music.youtube.com/playlist?list=PLH9RptlOAhk4) — 15 game tracks, 42 minutes, curated by the creator; not a claim of live game integration.
-- [IN UTERO — Martian Lemonade: album files on Google Drive](https://drive.google.com/drive/folders/1LpsiEei76iLl5-PxSwKIiqCnoRcK7y8M?usp=sharing) — owner-provided stream/download location, subject to sharing settings; it does not imply game integration.
-- **IN UTERO — Second Album: Work-in-Progress Preview:** [YouTube Music](https://music.youtube.com/playlist?list=PLNcAykkj6OPY) · [Google Drive stream/download](https://drive.google.com/drive/folders/1i-elKuDKMrIfDurgFTl9oquByZsF6I8W?usp=sharing) — an early preview of the second album, currently approximately halfway complete; final track selection and running order remain in development.
+- [Owner-maintained Facebook development media](https://www.facebook.com/KyleDanielWebster).
+- **Album 1 — Martian Lemonade:** completed, 15 tracks / 42 minutes. [Public Google Drive listening/download](https://drive.google.com/drive/folders/1LpsiEei76iLl5-PxSwKIiqCnoRcK7y8M?usp=sharing).
+- **Album 2 — Martian Ice:** completed, 15 tracks / approximately 44 minutes. [Public Google Drive listening/download](https://drive.google.com/drive/folders/1i-elKuDKMrIfDurgFTl9oquByZsF6I8W) · [Tracklist and release notes](MARTIAN_ICE.md). Final selection closed December 19, 2026; new songs continue in Album 3.
+- The creator's YouTube Music playlists remain linked in the [portfolio soundtrack section](README.md#development-media-and-soundtrack). Personal uploads are owner-only there; Drive is the public listening path.
 
-These are links to existing external material, **not** copies or independently audited demonstrations. Their availability and contents are controlled by the external platforms and owner.
+These creative/media publications do not establish game-Director integration, new native acceptance or physical-hardware capability. Original files and existing sharing permissions are preserved.
 
 ## Rights and access
 

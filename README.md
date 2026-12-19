@@ -11,6 +11,9 @@ Its architecture uses product-owned capabilities, SDKs, adapters, endpoints and 
 
 ### Portfolio navigation
 
+- [Live public project — products, accepted milestones and current work](https://github.com/users/Cuebster/projects/2)
+- [Martian Ice — completed second album, tracklist and public listening](MARTIAN_ICE.md)
+
 - [Executive Overview — Corporate Technology Brief](EXECUTIVE_OVERVIEW.md)
 - [Architecture Overview — Product Ownership and Integration](ARCHITECTURE_OVERVIEW.md)
 - [Engineering Evidence — Accepted Checkpoints and Integrity References](ENGINEERING_EVIDENCE.md)
@@ -74,6 +77,16 @@ Independent providers expose capabilities through their own endpoints and SDK co
 
 [Houston](https://github.com/Cuebster/Houston) adds signed operator control, durable requests and recovery over KZip. In Utero uses its reference adapter for worker recall and archive. Unreal and Cesium retain world authority.
 
+## Current engineering position — December 19, 2026
+
+The working suite now includes the **completed native read-only companion association** in IN UTERO: the authenticated owner resolves its association and a foreign account is refused. Existing character identity, ownership, history and lease were preserved through the verified stored return. This is accepted account-scoped context access; private-content retrieval and conversation remain separate work.
+
+**Selected-reference/M3 is implemented at source level.** The existing mail, companion, signed-administration and context adapters now connect explicit single-body authorization, provenance-bound source preparation and reference-only restoration. Actual M3 artifact preparation, complete production capacity, the affected native builds/deployment and end-to-end acceptance remain pending. Source implementation and constructed checks are not presented as a completed private-content feature.
+
+SEER is a working independent visual intelligence SDK with accepted bounded recognition, temporal continuity and contextual recall through application-owned adapters. Broader viewpoint/return recognition and uncertainty robustness remain active development objectives, with measured limitations preserved. KyleDaemon also has passive task-context/recall bindings checked offline; fresh integration proof stays attached to the next substantive authorized application operation rather than another standalone readiness test.
+
+[Open the public project](https://github.com/users/Cuebster/projects/2) for the current portfolio and accepted milestone cards. [Engineering Evidence](ENGINEERING_EVIDENCE.md#december-2026-account-scoped-association-and-selected-reference-work) records these acceptance levels; historical milestones below remain intact.
+
 ## Accepted native intelligence and physical behavior — November 30, 2026
 
 The accepted reference application now combines **automatic contextual recall, image-derived visual recognition and guarded native behavior**. Y7 demonstrated simulated physical seating/release, acquisition, loaded transport and unloading, followed by contextual intelligence integration and accepted native decision delivery. Red Gray demonstrated retained physical encounters, live visual/Pins-informed patrol influence, movement notice, experienced pause/assessment and resumption of its original patrol.
@@ -104,12 +117,14 @@ See the [engineering evidence overview](ENGINEERING_EVIDENCE.md) for the accepte
 
 ## Development media and soundtrack
 
-- **Existing engineering videos and screenshots:** [Owner-maintained Innerspace / In Utero development media on Facebook](https://www.facebook.com/KyleDanielWebster). Footage and images stay at the original source; access to individual posts depends on Facebook visibility settings.
-- **IN UTERO — Martian Lemonade (15 game tracks, 42 minutes):** [Listen on YouTube Music](https://music.youtube.com/playlist?list=PLH9RptlOAhk4). Creator-curated game soundtrack playlist. This music archive does not imply that the tracks are integrated into the live game Director.
-- **Martian Lemonade — full-album files:** [Owner-hosted Google Drive stream and download folder](https://drive.google.com/drive/folders/1LpsiEei76iLl5-PxSwKIiqCnoRcK7y8M?usp=sharing). The owner describes these as high-bitrate downloadable tracks; file access depends on Drive sharing permissions.
-- **IN UTERO — Second Album: Work-in-Progress Preview:** [Listen on YouTube Music](https://music.youtube.com/playlist?list=PLNcAykkj6OPY) · [Play/download on Google Drive](https://drive.google.com/drive/folders/1i-elKuDKMrIfDurgFTl9oquByZsF6I8W?usp=sharing). An early preview of the second In Utero album, currently approximately halfway complete. More tracks are coming; the final track selection and running order are still in development.
+- **Engineering videos and screenshots:** [Owner-maintained development media on Facebook](https://www.facebook.com/KyleDanielWebster). Individual posts follow their existing Facebook visibility.
+- **Album 1 — Martian Lemonade:** completed 15-track, 42-minute collection. [Public album files: listen/download](https://drive.google.com/drive/folders/1LpsiEei76iLl5-PxSwKIiqCnoRcK7y8M?usp=sharing) · [Creator's YouTube Music playlist](https://music.youtube.com/playlist?list=PLH9RptlOAhk4).
+- **Album 2 — Martian Ice:** completed 15-track collection, approximately 44 minutes, closed December 19, 2026. [Public album files: listen/download](https://drive.google.com/drive/folders/1i-elKuDKMrIfDurgFTl9oquByZsF6I8W) · [Final tracklist and access notes](MARTIAN_ICE.md) · [Creator's YouTube Music playlist](https://music.youtube.com/playlist?list=PLNcAykkj6OPY).
+- **Album 3:** the next collection for new songs; no release or new listening URL is announced yet.
 
-These external links are for presentation and context, not independent certification or software distribution.
+**Public listening:** use the Google Drive album links. YouTube Music personal uploads are playable only by the uploading account, even when a containing playlist is public; those playlist links are retained as the creator's library references, not promised public streams. See [YouTube Music's upload guidance](https://support.google.com/youtubemusic/answer/9716522).
+
+Soundtrack publication is separate from live game/audio-Director integration. Media and lyrics provide creative context rather than engineering acceptance evidence.
 
 ## Commercial positioning and availability
 

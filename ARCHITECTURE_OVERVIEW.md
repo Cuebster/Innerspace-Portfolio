@@ -114,6 +114,22 @@ Cesium and Unreal are dependencies of the In Utero application, not SEER. A futu
 
 Broader recognition and additional native applications remain future acceptance gates. The demonstrated native behavioral influence is bounded to the accepted tasks; fixed associations, retained-view similarity and automatic retrieval do not establish learning.
 
+## Account-scoped companion context — December 2026
+
+The application now has an accepted native read-only association boundary: the authenticated owner resolves its companion association while a foreign account receives no context. The application retains character, ownership, history and lease authority. Association is distinct from permission to read a private mail body.
+
+The next connection is source implemented through the existing owners:
+
+| Owner | Selected-reference responsibility | Current acceptance |
+| --- | --- | --- |
+| IN UTERO mail/controller and command bridge | Explicit one-body selection, authenticated predecessor-bound amendment and correlated body receipt | Source/constructed checks; actual v2 native operation pending |
+| Existing Houston administration adapter and owner approval | Exact request-specific approval and existing signed grant delivery | Existing association path accepted; extended v2 source pending native acceptance |
+| Application-owned context adapter and KyleDaemon LLM Client | Explicit owner/source/entry provenance, structured selected export and reference-only restoration | Source/offline checks; actual selected artifact, complete capacity and provider/native consumption pending |
+
+The LLM client exports an already-bound source; it is not a missing-data importer or chat generator. The single-body source adapter prepares one explicitly authorized closed input artifact without rewriting the existing personal corpus or MVP foundation. Save/continue retains reference/binding metadata in the original account store and revalidates current material; it does not replace character state or custody.
+
+The existing bounded profile limit and historical evidence remain intact. No source fixture or free-space figure is promoted to a production capacity pass. [Current acceptance detail](ENGINEERING_EVIDENCE.md#december-2026-account-scoped-association-and-selected-reference-work) · [Public project](https://github.com/users/Cuebster/projects/2).
+
 ## Integration rules that matter
 
 1. **Independent product authority.** Each product retains control of its interfaces, dependencies, state, and distribution.
