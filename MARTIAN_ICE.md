@@ -8,7 +8,7 @@ Created and curated by Kyle Daniel Webster for IN UTERO / INNERSPACE. The curren
 
 **[Open the public album folder](https://drive.google.com/drive/folders/1i-elKuDKMrIfDurgFTl9oquByZsF6I8W)**
 
-All 15 selected track files were checked for public reader access on December 19, 2026. Use the individual links below for the ordered collection. The existing cover and original files remain in their established folder; duplicate copies are preserved and are not counted as additional tracks.
+All 15 selected track files were checked for public reader access on December 19, 2026. The Drive folder contains the 15 MP3 tracks numbered **01–15** in the same running order as the YouTube Music playlist, plus the album cover. Use the individual links below for the ordered collection.
 
 [Creator's YouTube Music playlist — Martian Ice](https://music.youtube.com/playlist?list=PLNcAykkj6OPY). Its description now identifies the album as complete and retains the 15-track order. YouTube Music personal uploads are owner-only even inside public playlists; the Drive links above and below are the public listening/download path. [Platform guidance](https://support.google.com/youtubemusic/answer/9716522).
 
@@ -30,9 +30,9 @@ All 15 selected track files were checked for public reader access on December 19
 | 12 | The Same Sky | 3:03 | [MP3](https://drive.google.com/file/d/18B_n1z7xt1sVmYrcFfAXwlH5t5vOGxvj/view?usp=drivesdk) |
 | 13 | Under My Sight | 2:52 | [MP3](https://drive.google.com/file/d/1ConBDQ7hKZ8SddXBhskDGp5f3jcP89pB/view?usp=drivesdk) |
 | 14 | Observation Is Not Clearance | 2:52 | [MP3](https://drive.google.com/file/d/1OS9U47cHk7u_auc1mswudsiA7EabvFQ_/view?usp=drivesdk) |
-| 15 | Tether & Torque (Swept Volume) | 3:10 | [MP4](https://drive.google.com/file/d/10E9ADGedvEs13rpoNwn-aiGGDgwmQhUG/view?usp=drivesdk) |
+| 15 | Tether & Torque (Swept Volume) | 3:10 | [MP3](https://drive.google.com/file/d/1juwDCT8ZZ3EQTK7bx6UlWRpP8K7xxVJq/view?usp=drivesdk) |
 
-The playlist displays **44 minutes**; its displayed individual durations sum to **44:04**. These are playlist display values, not a new sample-accurate audio measurement. The release files comprise 14 MP3s and one MP4 for *Tether & Torque (Swept Volume)*; no combined audio master or format conversion was created by this closeout.
+The playlist displays **44 minutes**; its displayed individual durations sum to **44:04**. These are playlist display values, not a new sample-accurate audio measurement. All **15 release files are MP3s**, including the corrected *Tether & Torque (Swept Volume)* file. No combined audio master or format conversion was created by this closeout.
 
 ## Release boundary
 
