@@ -12,6 +12,7 @@ Its architecture uses product-owned capabilities, SDKs, adapters, endpoints and 
 ### Portfolio navigation
 
 - [Live public project — products, accepted milestones and current work](https://github.com/users/Cuebster/projects/2)
+- [Martian Lemonade — completed debut album, tracklist and public listening](MARTIAN_LEMONADE.md)
 - [Martian Ice — completed second album, tracklist and public listening](MARTIAN_ICE.md)
 
 - [Executive Overview — Corporate Technology Brief](EXECUTIVE_OVERVIEW.md)
@@ -118,7 +119,7 @@ See the [engineering evidence overview](ENGINEERING_EVIDENCE.md) for the accepte
 ## Development media and soundtrack
 
 - **Engineering videos and screenshots:** [Owner-maintained development media on Facebook](https://www.facebook.com/KyleDanielWebster). Individual posts follow their existing Facebook visibility.
-- **Album 1 — Martian Lemonade:** completed 15-track, 42-minute collection. [Public album files: listen/download](https://drive.google.com/drive/folders/1LpsiEei76iLl5-PxSwKIiqCnoRcK7y8M?usp=sharing) · [Creator's YouTube Music playlist](https://music.youtube.com/playlist?list=PLH9RptlOAhk4).
+- **Album 1 — Martian Lemonade:** completed 15-track, approximately 42-minute collection. [Public album files: listen/download](https://drive.google.com/drive/folders/1LpsiEei76iLl5-PxSwKIiqCnoRcK7y8M?usp=sharing) · [Final tracklist and access notes](MARTIAN_LEMONADE.md) · [Creator's YouTube Music playlist](https://music.youtube.com/playlist?list=PLH9RptlOAhk4).
 - **Album 2 — Martian Ice:** completed 15-track collection, approximately 44 minutes, closed December 19, 2026. [Public album files: listen/download](https://drive.google.com/drive/folders/1i-elKuDKMrIfDurgFTl9oquByZsF6I8W) · [Final tracklist and access notes](MARTIAN_ICE.md) · [Creator's YouTube Music playlist](https://music.youtube.com/playlist?list=PLNcAykkj6OPY).
 - **Album 3:** the next collection for new songs; no release or new listening URL is announced yet.
 
